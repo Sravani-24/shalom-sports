@@ -1,0 +1,55 @@
+{
+  "brand": "Shalom Sports",
+  "locationLine": "Secunderabad · Since Day One",
+  "heroTitle": "Gear that performs. Prices that respect you.",
+  "heroSubtitle": "Sports gloves, activewear, footwear and equipment - hand-picked by athletic trainers and a former national athlete. Real advice. Fair prices. Zero fluff.",
+  "phone": "08008000517",
+  "heroStats": [
+    { "value": "3.9/5", "label": "Google Rating" },
+    { "value": "22+", "label": "Local Reviews" },
+    { "value": "9:30 PM", "label": "Open Daily Until" }
+  ],
+  "aboutTitle": "A sports shop run by athletes. Not accountants.",
+  "aboutCopy": "We started Shalom Sports with one belief - every player, from a school-ground kid to a district champion, deserves gear that actually works and honest advice from someone who has been on the field.",
+  "aboutPoints": [
+    { "title": "Personal Guidance", "text": "Every customer meets a trainer - not a salesperson." },
+    { "title": "Athlete-Curated", "text": "Every product tested by people who compete." }
+  ],
+  "categories": [
+    { "title": "Sports Gloves", "subtitle": "Grip. Guard. Go." },
+    { "title": "Activewear", "subtitle": "Move. Sweat. Repeat." },
+    { "title": "Athletic Footwear", "subtitle": "Every Step Counts." },
+    { "title": "Equipment", "subtitle": "Iron and Intent." },
+    { "title": "Accessories", "subtitle": "Small kit. Big impact." }
+  ],
+  "trustPoints": [
+    "Expert Guidance - Run by athletic trainers and a former national athlete.",
+    "Fair Pricing - Honest rates with no inflated MRP games.",
+    "Quality Products - Durable, tested sports gear only.",
+    "Local and Trusted - Serving Secunderabad athletes for years."
+  ],
+  "reviews": [
+    {
+      "text": "Great sports store in Malkajgiri. The owner guided me on selecting the right cricket gloves. Reasonable pricing and honest advice.",
+      "name": "Prem Sagar Kavali"
+    },
+    {
+      "text": "Good collection of sportswear and equipment. Staff suggests what actually works because they are athletes themselves.",
+      "name": "Sista Ajay Sharma"
+    },
+    {
+      "text": "Nice local sports shop with quality products. Helped me choose proper gym gloves and grip quickly.",
+      "name": "Raghu Nandan"
+    }
+  ],
+  "address": "Anandhbagh, 23-161, RK Nagar Colony, Malkajgiri, Secunderabad, Telangana 500047",
+  "hours": [
+    "Monday: 9:30 AM - 9:30 PM",
+    "Tuesday: 9:30 AM - 9:30 PM",
+    "Wednesday: 9:30 AM - 9:30 PM",
+    "Thursday: 9:30 AM - 9:30 PM",
+    "Friday: 9:30 AM - 9:30 PM",
+    "Saturday: 9:30 AM - 9:30 PM",
+    "Sunday: 9:30 AM - 9:30 PM"
+  ]
+}
